@@ -340,5 +340,3 @@ From interpreting execution outcomes to recovering tasks, retaining useful exper
 ## 10. Conclusion
 
 ---
-
-Repository organization inspired by [Awesome 3D and 4D World Models](https://github.com/worldbench/awesome-3d-4d-world-models).
