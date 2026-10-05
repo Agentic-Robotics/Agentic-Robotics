@@ -4,7 +4,6 @@ A literature companion to **Agentic Robotics: A Survey**, organized around four 
 
 These perspectives overlap. A method may appear in multiple sections when it contributes different functions; the organization does not prescribe separate modules or a fixed execution sequence.
 
-> **Current scope:** The chapter and subsection outline is in place. Literature entries are populated for Chapters 7 and 8; the remaining chapters contain headings only. Entries follow the current manuscript bibliography.
 
 ## Table of Contents
 
