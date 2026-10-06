@@ -51,17 +51,81 @@ These perspectives overlap. A method may appear in multiple sections when it con
 
 ## 2. Background: Robot Autonomy, Foundation Models, and Embodied Interfaces
 
+The formal setting of robot autonomy (partial observability, options, task and motion planning, layered architectures), what foundation models contribute to robot capabilities, and the embodied interfaces through which an agent invokes those capabilities.
+
 <a id="chapter-2-1"></a>
 
 ### 2.1. Foundations of Robot Autonomy
+
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| Deliberation for autonomous robots: A survey<br><sub>Classical autonomy foundation</sub> | Artificial Intelligence / 2017 | [DOI](https://doi.org/10.1016/j.artint.2014.11.003) |
+| A Review of Robot Learning for Manipulation: Challenges, Representations, and Algorithms<br><sub>Survey</sub> | Journal of Machine Learning Research / 2021 | [Paper](https://arxiv.org/abs/1907.03146) |
+| Planning and acting in partially observable stochastic domains<br><sub>Classical POMDP formulation</sub> | Artificial Intelligence / 1998 | [DOI](https://doi.org/10.1016/S0004-3702%2898%2900023-X) |
+| Partially Observable Markov Decision Processes in Robotics: A Survey<br><sub>Survey</sub> | IEEE Transactions on Robotics / 2023 | [Paper](https://arxiv.org/abs/2209.10342) · [DOI](https://doi.org/10.1109/TRO.2022.3200138) |
+| STRIPS: A New Approach to the Application of Theorem Proving to Problem Solving<br><sub>Classical planning foundation</sub> | Artificial Intelligence / 1971 | [DOI](https://doi.org/10.1016/0004-3702%2871%2990010-5) |
+| Automated Planning and Acting<br><sub>Textbook</sub> | Cambridge University Press / 2016 | [DOI](https://doi.org/10.1017/CBO9781139583923) |
+| Planning Algorithms<br><sub>Textbook</sub> | Cambridge University Press / 2006 | [DOI](https://doi.org/10.1017/CBO9780511546877) |
+| Springer Handbook of Robotics<br><sub>Handbook</sub> | Springer / 2016 | [DOI](https://doi.org/10.1007/978-3-319-32552-1) |
+| Integrated Task and Motion Planning<br><sub>TAMP survey</sub> | Annual Review of Control, Robotics, and Autonomous Systems / 2021 | [Paper](https://arxiv.org/abs/2010.01083) |
+| On three-layer architectures<br><sub>Classical layered architecture</sub> | Artificial Intelligence and Mobile Robots (book chapter) / 1998 | [ACM DL](https://dl.acm.org/doi/10.5555/292092.292130) |
+| The State of Robot Motion Generation<br><sub>Survey</sub> | ISRR / 2024 | [Paper](https://arxiv.org/abs/2410.12172) |
+| Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning<br><sub>Options framework; foundational RL method</sub> | Artificial Intelligence / 1999 | [DOI](https://doi.org/10.1016/S0004-3702%2899%2900052-1) |
 
 <a id="chapter-2-2"></a>
 
 ### 2.2. Foundation Models and Robot Capabilities
 
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| On the Opportunities and Risks of Foundation Models<br><sub>Foundation-model survey</sub> | arXiv / 2021 | [Paper](https://arxiv.org/abs/2108.07258) |
+| Foundation Models for Decision Making: Problems, Methods, and Opportunities<br><sub>Survey</sub> | arXiv / 2023 | [Paper](https://arxiv.org/abs/2303.04129) |
+| An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond<br><sub>Evaluation report</sub> | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.24170) |
+| Open X-Embodiment: Robotic Learning Datasets and RT-X Models<br><sub>Dataset and models</sub> | ICRA / 2024 | [DOI](https://doi.org/10.1109/ICRA57147.2024.10611477) |
+| DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset<br><sub>Dataset</sub> | RSS / 2024 | [Paper](https://www.roboticsproceedings.org/rss20/p120.html) · [DOI](https://doi.org/10.15607/RSS.2024.XX.120) |
+| Octo: An Open-Source Generalist Robot Policy | RSS / 2024 | [DOI](https://doi.org/10.15607/RSS.2024.XX.090) |
+| Scaling Proprioceptive-Visual Learning with Heterogeneous Pre-trained Transformers (HPT) | NeurIPS / 2024 | [Paper](https://arxiv.org/abs/2409.20537) |
+| A Survey on Vision-Language-Action Models for Embodied AI<br><sub>VLA survey</sub> | IEEE Transactions on Neural Networks and Learning Systems / 2026 | [Paper](https://arxiv.org/abs/2405.14093) · [DOI](https://doi.org/10.1109/TNNLS.2025.3650584) |
+| FAST: Efficient Action Tokenization for Vision-Language-Action Models | RSS / 2025 | [Paper](https://arxiv.org/abs/2501.09747) |
+| π₀: A Vision-Language-Action Flow Model for General Robot Control | RSS / 2025 | [Paper](https://arxiv.org/abs/2410.24164) · [DOI](https://doi.org/10.15607/RSS.2025.XXI.010) |
+| π₀.₇: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities | arXiv / 2026 | [Paper](https://arxiv.org/abs/2604.15483) |
+| PaLM-E: An Embodied Multimodal Language Model | ICML / 2023 | [Paper](https://proceedings.mlr.press/v202/driess23a.html) |
+| Vision-Language Models as Success Detectors<br><sub>Enabling success detector</sub> | CoLLAs / 2023 | [Paper](https://arxiv.org/abs/2303.07280) |
+| RoboReward: General-Purpose Vision-Language Reward Models for Robotics<br><sub>Enabling reward model; also in Chapter 7</sub> | arXiv / 2026 | [Paper](https://arxiv.org/abs/2601.00675) |
+| SAM 2: Segment Anything in Images and Videos<br><sub>General vision model</sub> | ICLR / 2025 | [Paper](https://arxiv.org/abs/2408.00714) |
+| Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer | arXiv / 2025 | [Paper](https://arxiv.org/abs/2510.03342) |
+| Language Models are Few-Shot Learners (GPT-3)<br><sub>General-purpose language model</sub> | NeurIPS / 2020 | [Paper](https://arxiv.org/abs/2005.14165) |
+| Learning Transferable Visual Models From Natural Language Supervision (CLIP)<br><sub>Vision-language representation</sub> | ICML / 2021 | [Paper](https://arxiv.org/abs/2103.00020) |
+| RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control | CoRL / 2023 | [Paper](https://proceedings.mlr.press/v229/zitkovich23a.html) |
+| V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning<br><sub>Video foundation model</sub> | arXiv / 2025 | [Paper](https://arxiv.org/abs/2506.09985) |
+| Cosmos World Foundation Model Platform for Physical AI<br><sub>World foundation model platform</sub> | arXiv / 2025 | [Paper](https://arxiv.org/abs/2501.03575) |
+| Vision Language Models are In-Context Value Learners (GVL)<br><sub>Enabling progress evaluator; also in Chapter 7</sub> | ICLR / 2025 | [Paper](https://openreview.net/forum?id=friHAl5ofG) |
+
 <a id="chapter-2-3"></a>
 
 ### 2.3. Embodied Interfaces and Execution Mechanisms
+
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| STRIPS: A New Approach to the Application of Theorem Proving to Problem Solving<br><sub>Classical planning foundation</sub> | Artificial Intelligence / 1971 | [DOI](https://doi.org/10.1016/0004-3702%2871%2990010-5) |
+| Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning<br><sub>Options framework; foundational RL method</sub> | Artificial Intelligence / 1999 | [DOI](https://doi.org/10.1016/S0004-3702%2899%2900052-1) |
+| Robot Operating System 2: Design, Architecture, and Uses in the Wild<br><sub>Robot middleware</sub> | Science Robotics / 2022 | [Paper](https://arxiv.org/abs/2211.07752) · [DOI](https://doi.org/10.1126/scirobotics.abm6074) |
+| From Skills to Symbols: Learning Symbolic Representations for Abstract High-Level Planning<br><sub>Foundational skills-to-symbols method</sub> | Journal of Artificial Intelligence Research / 2018 | [Paper](https://jair.org/index.php/jair/article/view/11175) · [DOI](https://doi.org/10.1613/jair.5575) |
+| SkiROS2: A Skill-Based Robot Control Platform for ROS<br><sub>Skill-based control platform</sub> | IROS / 2023 | [DOI](https://doi.org/10.1109/IROS55552.2023.10342216) |
+| Toolformer: Language Models Can Teach Themselves to Use Tools<br><sub>General agent method</sub> | NeurIPS / 2023 | [Paper](https://arxiv.org/abs/2302.04761) · [DOI](https://doi.org/10.52202/075280-2997) |
+| ReAct: Synergizing Reasoning and Acting in Language Models<br><sub>General agent method</sub> | ICLR / 2023 | [Paper](https://arxiv.org/abs/2210.03629) |
+| Model Context Protocol Specification, Revision 2024-11-05 (MCP)<br><sub>Tool-interface specification</sub> | Specification / 2024 | [Spec](https://modelcontextprotocol.io/specification/2024-11-05) |
+| ROS-MCP-Server: Connect AI Models with Robots using MCP and ROS<br><sub>Software; GitHub repository</sub> | GitHub / 2025 | [GitHub](https://github.com/robotmcp/ros-mcp-server) |
+| Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents<br><sub>Also in Chapter 7</sub> | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.08448) |
+| The Symbol Grounding Problem<br><sub>Symbol grounding; foundational</sub> | Physica D: Nonlinear Phenomena / 1990 | [DOI](https://doi.org/10.1016/0167-2789%2890%2990087-6) |
+| The Ecological Approach to Visual Perception<br><sub>Affordance theory; foundational</sub> | Houghton Mifflin / 1979 | [DOI](https://doi.org/10.4324/9781315740218) |
+| Affordances in Robotic Tasks – A Survey<br><sub>Survey</sub> | arXiv / 2020 | [Paper](https://arxiv.org/abs/2004.07400) |
+| OK-Robot: What Really Matters in Integrating Open-Knowledge Models for Robotics | RSS / 2024 | [Paper](https://arxiv.org/abs/2401.12202) · [DOI](https://doi.org/10.15607/RSS.2024.XX.091) |
+| Behavior Trees in Robotics and AI: An Introduction<br><sub>Behavior trees; textbook</sub> | CRC Press / 2018 | [Paper](https://arxiv.org/abs/1709.00084) |
+| Towards the Harness of Embodied Agents (Thea)<br><sub>Also in Chapter 7</sub> | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.11246) |
+| ETA: A New Agentic Paradigm for Embodied Tasks<br><sub>Also in Chapter 7</sub> | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.03924) |
+
+<sub>Publication details follow the manuscript bibliography. A paper appears in every subsection that discusses it.</sub>
 
 <a id="chapter-3"></a>
 
@@ -119,21 +183,147 @@ These perspectives overlap. A method may appear in multiple sections when it con
 
 ## 6. Agentic Decision-Making, Planning and Coordination
 
+From proposing and selecting the next behavior to planning multi-step sequences, handing control between decision levels, dividing work among robots and people, and using predicted outcomes before the robot commits to an action.
+
 <a id="chapter-6-1"></a>
 
 ### 6.1. Action Proposal and Selection
+
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| Cognitive Architectures for Language Agents (CoALA)<br><sub>General agent architecture</sub> | Transactions on Machine Learning Research / 2024 | [Paper](https://arxiv.org/abs/2309.02427) |
+| Do As I Can, Not As I Say: Grounding Language in Robotic Affordances (SayCan) | arXiv / 2022 | [Paper](https://arxiv.org/abs/2204.01691) |
+| Grounded Decoding: Guiding Text Generation with Grounded Models for Embodied Agents | NeurIPS / 2023 | [Paper](https://arxiv.org/abs/2303.00855) |
+| SayCanPay: Heuristic Planning with Large Language Models using Learnable Domain Knowledge | AAAI / 2024 | [Paper](https://arxiv.org/abs/2308.12682) · [DOI](https://doi.org/10.1609/aaai.v38i18.29991) |
+| Code as Policies: Language Model Programs for Embodied Control | ICRA / 2023 | [Paper](https://arxiv.org/abs/2209.07753) |
+| VoxPoser: Composable 3D Value Maps for Robotic Manipulation with Language Models | CoRL / 2023 | [Paper](https://arxiv.org/abs/2307.05973) |
+| RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control | CoRL / 2023 | [Paper](https://proceedings.mlr.press/v229/zitkovich23a.html) |
+| OpenVLA: An Open-Source Vision-Language-Action Model | CoRL / 2024 | [Paper](https://arxiv.org/abs/2406.09246) |
+| π₀: A Vision-Language-Action Flow Model for General Robot Control | RSS / 2025 | [Paper](https://arxiv.org/abs/2410.24164) · [DOI](https://doi.org/10.15607/RSS.2025.XXI.010) |
+| π₀.₅: a Vision-Language-Action Model with Open-World Generalization | arXiv / 2025 | [Paper](https://arxiv.org/abs/2504.16054) |
+| Robotic Control via Embodied Chain-of-Thought Reasoning (ECoT) | CoRL / 2025 | [Paper](https://arxiv.org/abs/2407.08693) |
+| Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance (V-GPS) | CoRL / 2024 | [Paper](https://arxiv.org/abs/2410.13816) |
+| RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models | CoRL / 2025 | [Paper](https://arxiv.org/abs/2506.17811) |
+| Hume: Introducing System-2 Thinking in Visual-Language-Action Model | arXiv / 2025 | [Paper](https://arxiv.org/abs/2505.21432) |
+| From Foresight to Forethought: VLM-In-the-Loop Policy Steering via Latent Alignment (FOREWARN) | RSS / 2025 | [Paper](https://arxiv.org/abs/2502.01828) · [DOI](https://doi.org/10.15607/RSS.2025.XXI.076) |
+| Robots That Ask For Help: Uncertainty Alignment for Large Language Model Planners (KnowNo) | CoRL / 2023 | [Paper](https://arxiv.org/abs/2307.01928) |
+| Introspective Planning: Aligning Robots' Uncertainty with Inherent Task Ambiguity | NeurIPS / 2024 | [Paper](https://arxiv.org/abs/2402.06529) |
+| When to act, ask, or learn: Uncertainty-aware policy steering (UPS) | RSS / 2026 | [Paper](https://arxiv.org/abs/2602.22474) |
 
 <a id="chapter-6-2"></a>
 
 ### 6.2. Task Planning and Execution Coordination
 
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning<br><sub>Options framework; foundational RL method</sub> | Artificial Intelligence / 1999 | [DOI](https://doi.org/10.1016/S0004-3702%2899%2900052-1) |
+| On three-layer architectures<br><sub>Classical layered architecture</sub> | Artificial Intelligence and Mobile Robots (book chapter) / 1998 | [ACM DL](https://dl.acm.org/doi/10.5555/292092.292130) |
+| Deliberation for autonomous robots: A survey<br><sub>Classical autonomy foundation</sub> | Artificial Intelligence / 2017 | [DOI](https://doi.org/10.1016/j.artint.2014.11.003) |
+
+#### 6.2.1 Task Decomposition and Constraint Satisfaction
+
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| Integrated Task and Motion Planning<br><sub>TAMP survey</sub> | Annual Review of Control, Robotics, and Autonomous Systems / 2021 | [Paper](https://arxiv.org/abs/2010.01083) |
+| ProgPrompt: Generating Situated Robot Task Plans using Large Language Models | ICRA / 2023 | [Paper](https://arxiv.org/abs/2209.11302) · [DOI](https://doi.org/10.1109/ICRA48891.2023.10161317) |
+| LLM-Planner: Few-Shot Grounded Planning for Embodied Agents with Large Language Models | ICCV / 2023 | [Paper](https://arxiv.org/abs/2212.04088) |
+| Text2Motion: From Natural Language Instructions to Feasible Plans | Autonomous Robots / 2023 | [Paper](https://arxiv.org/abs/2303.12153) · [DOI](https://doi.org/10.1007/s10514-023-10131-7) |
+| LLM+P: Empowering Large Language Models with Optimal Planning Proficiency | arXiv / 2023 | [Paper](https://arxiv.org/abs/2304.11477) |
+| From Pixels to Predicates: Learning Symbolic World Models via Pretrained VLMs (pix2pred) | IEEE Robotics and Automation Letters / 2026 | [Paper](https://arxiv.org/abs/2501.00296) · [DOI](https://doi.org/10.1109/LRA.2026.3662533) |
+| DELTA: Decomposed Efficient Long-Term Robot Task Planning using Large Language Models | ICRA / 2025 | [Paper](https://arxiv.org/abs/2404.03275) |
+| SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Robot Task Planning | CoRL / 2023 | [Paper](https://arxiv.org/abs/2307.06135) |
+| LLM³: Large Language Model-based Task and Motion Planning with Motion Failure Reasoning | IROS / 2024 | [Paper](https://arxiv.org/abs/2403.11552) · [DOI](https://doi.org/10.1109/IROS58592.2024.10801328) |
+| Trust the PRoC3S: Solving Long-Horizon Robotics Problems with LLMs and Constraint Satisfaction | CoRL / 2025 | [Paper](https://proceedings.mlr.press/v270/curtis25a.html) |
+| Open-World Task and Motion Planning via Vision-Language Model Generated Constraints (OWL-TAMP) | IEEE Robotics and Automation Letters / 2026 | [Paper](https://arxiv.org/abs/2411.08253) · [DOI](https://doi.org/10.1109/LRA.2026.3656799) |
+| Guiding Long-Horizon Task and Motion Planning with Vision Language Models (VLM-TAMP) | ICRA / 2025 | [Paper](https://arxiv.org/abs/2410.02193) |
+| TiPToP: A Modular Open-Vocabulary Robot Manipulation System That Plans | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.09971) |
+| AutoTAMP: Autoregressive Task and Motion Planning with LLMs as Translators and Checkers | arXiv / 2023 | [Paper](https://arxiv.org/abs/2306.06531) |
+| ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation | CoRL / 2025 | [Paper](https://proceedings.mlr.press/v270/huang25g.html) |
+| LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks<br><sub>Position paper</sub> | ICML / 2024 | [Paper](https://arxiv.org/abs/2402.01817) |
+
+#### 6.2.2 Hierarchical Execution and Scheduling
+
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models | arXiv / 2025 | [Paper](https://arxiv.org/abs/2502.19417) |
+| HAMSTER: Hierarchical Action Models for Open-World Robot Manipulation | ICLR / 2025 | [Paper](https://arxiv.org/abs/2502.05485) |
+| Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control | arXiv / 2026 | [Paper](https://arxiv.org/abs/2602.13193) |
+| ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning | NeurIPS / 2025 | [Paper](https://arxiv.org/abs/2507.16815) · [DOI](https://doi.org/10.52202/085713-2773) |
+| Inner monologue: Embodied reasoning through planning with language models<br><sub>Also in Chapter 7</sub> | arXiv / 2022 | [Paper](https://arxiv.org/abs/2207.05608) |
+| SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments | ICAPS / 2024 | [Paper](https://arxiv.org/abs/2309.04077) · [DOI](https://doi.org/10.1609/icaps.v34i1.31506) |
+| OneTwoVLA: A Unified Vision-Language-Action Model with Adaptive Reasoning | ICLR / 2026 | [Paper](https://arxiv.org/abs/2505.11917) |
+| Between MDPs and semi-MDPs: A framework for temporal abstraction in reinforcement learning<br><sub>Options framework; foundational RL method</sub> | Artificial Intelligence / 1999 | [DOI](https://doi.org/10.1016/S0004-3702%2899%2900052-1) |
+| What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.10267) |
+| Real-Time Execution of Action Chunking Flow Policies (RTC) | NeurIPS / 2025 | [Paper](https://arxiv.org/abs/2506.07339) · [DOI](https://doi.org/10.52202/085713-1122) |
+| HiRT: Enhancing Robotic Control with Hierarchical Robot Transformers | CoRL / 2024 | [Paper](https://arxiv.org/abs/2410.05273) |
+| Addressing the Orchestration Gap in Generalist Robots via Physical Agency (Pigey) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.21725) |
+| CoPAL: Corrective Planning of Robot Actions with Large Language Models | ICRA / 2024 | [Paper](https://arxiv.org/abs/2310.07263) · [DOI](https://doi.org/10.1109/ICRA57147.2024.10610434) |
+| MALMM: Multi-Agent Large Language Models for Zero-Shot Robotic Manipulation | IROS / 2025 | [Paper](https://arxiv.org/abs/2411.17636) · [DOI](https://doi.org/10.1109/IROS60139.2025.11247340) |
+
+#### 6.2.3 Multi-Robot and Human–Robot Coordination
+
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| SMART-LLM: Smart Multi-Agent Robot Task Planning using Large Language Models | IROS / 2024 | [Paper](https://arxiv.org/abs/2309.10062) · [DOI](https://doi.org/10.1109/IROS58592.2024.10802322) |
+| RoCo: Dialectic Multi-Robot Collaboration with Large Language Models | ICRA / 2024 | [Paper](https://arxiv.org/abs/2307.04738) · [DOI](https://doi.org/10.1109/ICRA57147.2024.10610855) |
+| Scalable Multi-Robot Collaboration with Large Language Models: Centralized or Decentralized Systems? | ICRA / 2024 | [Paper](https://arxiv.org/abs/2309.15943) · [DOI](https://doi.org/10.1109/ICRA57147.2024.10610676) |
+| Building Cooperative Embodied Agents Modularly with Large Language Models (CoELA) | ICLR / 2024 | [Paper](https://arxiv.org/abs/2307.02485) |
+| Long-Horizon Planning for Multi-Agent Robots in Partially Observable Environments (LLaMAR) | NeurIPS / 2024 | [Paper](https://arxiv.org/abs/2407.10031) |
+| EMOS: Embodiment-aware Heterogeneous Multi-robot Operating System with LLM Agents | ICLR / 2025 | [Paper](https://arxiv.org/abs/2410.22662) |
+| COHERENT: Collaboration of Heterogeneous Multi-Robot System with Large Language Models | ICRA / 2025 | [Paper](https://arxiv.org/abs/2409.15146) · [DOI](https://doi.org/10.1109/ICRA55743.2025.11127808) |
+| LaMMA-P: Generalizable Multi-Agent Long-Horizon Task Allocation and Planning with LM-Driven PDDL Planner | ICRA / 2025 | [Paper](https://arxiv.org/abs/2409.20560) |
+| PARTNR: A Benchmark for Planning and Reasoning in Embodied Multi-agent Tasks<br><sub>Benchmark</sub> | ICLR / 2025 | [Paper](https://arxiv.org/abs/2411.00081) |
+| ProVox: Personalization and Proactive Planning for Situated Human-Robot Collaboration | IEEE Robotics and Automation Letters / 2025 | [Paper](https://arxiv.org/abs/2506.12248) |
+| MOSAIC: Modular Foundation Models for Assistive and Interactive Cooking | CoRL / 2024 | [Paper](https://arxiv.org/abs/2402.18796) |
+| Learning to Assist: Collaborative VLAs for Implicit Human-Robot Collaboration | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.12475) |
+
 <a id="chapter-6-3"></a>
 
 ### 6.3. World Models and Predictive Action Evaluation
 
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| Dyna, an integrated architecture for learning, planning, and reacting<br><sub>Foundational model-based RL</sub> | ACM SIGART Bulletin / 1991 | [DOI](https://doi.org/10.1145/122344.122377) |
+| Mastering diverse control tasks through world models (DreamerV3)<br><sub>Model-based RL method</sub> | Nature / 2025 | [Paper](https://arxiv.org/abs/2301.04104) · [DOI](https://doi.org/10.1038/s41586-025-08744-2) |
+| TD-MPC2: Scalable, Robust World Models for Continuous Control<br><sub>Model-based RL method</sub> | ICLR / 2024 | [Paper](https://arxiv.org/abs/2310.16828) |
+| World Model for Robot Learning: A Comprehensive Survey<br><sub>World-model survey</sub> | The International Journal of Robotics Research / 2026 | [Paper](https://arxiv.org/abs/2605.00080) · [DOI](https://doi.org/10.1177/02783649261488980) |
+| Learning Universal Policies via Text-Guided Video Generation (UniPi) | NeurIPS / 2023 | [Paper](https://arxiv.org/abs/2302.00111) |
+| Compositional Foundation Models for Hierarchical Planning (HiP) | NeurIPS / 2023 | [Paper](https://arxiv.org/abs/2309.08587) |
+| Video Language Planning (VLP) | ICLR / 2024 | [Paper](https://openreview.net/forum?id=9pKtcJcMP3) |
+| Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations (RIGVid) | ICLR / 2026 | [Paper](https://arxiv.org/abs/2507.00990) |
+| RoboDreamer: Learning Compositional World Models for Robot Imagination | ICML / 2024 | [Paper](https://proceedings.mlr.press/v235/zhou24f.html) |
+| Learning to Act from Actionless Videos through Dense Correspondences (AVDC) | ICLR / 2024 | [Paper](https://arxiv.org/abs/2310.08576) |
+| Zero-Shot Robotic Manipulation with Pretrained Image-Editing Diffusion Models (SuSIE) | ICLR / 2024 | [Paper](https://arxiv.org/abs/2310.10639) |
+| DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning | ICML / 2025 | [Paper](https://arxiv.org/abs/2411.04983) |
+| V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning<br><sub>Video foundation model</sub> | arXiv / 2025 | [Paper](https://arxiv.org/abs/2506.09985) |
+| Navigation World Models (NWM) | CVPR / 2025 | [Paper](https://arxiv.org/abs/2412.03572) |
+| Hierarchical Planning with Latent World Models (HWM) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2604.03208) |
+| FLIP: Flow-Centric Generative Planning as General-Purpose Manipulation World Model | ICLR / 2025 | [Paper](https://openreview.net/forum?id=B2N0nCVC91) |
+| Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning | ICLR / 2026 | [Paper](https://arxiv.org/abs/2601.16163) |
+| From Foresight to Forethought: VLM-In-the-Loop Policy Steering via Latent Alignment (FOREWARN) | RSS / 2025 | [Paper](https://arxiv.org/abs/2502.01828) · [DOI](https://doi.org/10.15607/RSS.2025.XXI.076) |
+| Inference-Time Enhancement of Generative Robot Policies via Predictive World Modeling (GPC) | IEEE Robotics and Automation Letters / 2026 | [Paper](https://arxiv.org/abs/2502.00622) · [DOI](https://doi.org/10.1109/LRA.2026.3673995) |
+| τ₀-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.16885) |
+| Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets (UWM) | RSS / 2025 | [Paper](https://arxiv.org/abs/2504.02792) · [DOI](https://doi.org/10.15607/RSS.2025.XXI.015) |
+| World Action Models are Zero-shot Policies (DreamZero) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2602.15922) |
+| Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations (VPP) | ICML / 2025 | [Paper](https://arxiv.org/abs/2412.14803) |
+| Predictive Inverse Dynamics Models are Scalable Learners for Robotic Manipulation (Seer) | ICLR / 2025 | [Paper](https://arxiv.org/abs/2412.15109) |
+| Test-Time Scaling for World Action Models via Zero-Shot Geometric Evaluation (GeoBoN) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.17454) |
+| World-Coherent Decoding: Self-Verifying Test-Time Planning for World Action Models (WCD) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.02159) |
+| WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models<br><sub>Benchmark</sub> | arXiv / 2026 | [Paper](https://arxiv.org/abs/2602.08971) |
+| World-in-World: World Models in a Closed-Loop World<br><sub>Benchmark</sub> | ICLR / 2026 | [Paper](https://arxiv.org/abs/2510.18135) |
+| World Models That Know When They Don't Know: Controllable Video Generation with Calibrated Uncertainty | arXiv / 2025 | [Paper](https://arxiv.org/abs/2512.05927) |
+
 <a id="chapter-6-4"></a>
 
 ### 6.4. Summary and Open Questions
+
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.10267) |
+| WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models<br><sub>Benchmark</sub> | arXiv / 2026 | [Paper](https://arxiv.org/abs/2602.08971) |
+| World-in-World: World Models in a Closed-Loop World<br><sub>Benchmark</sub> | ICLR / 2026 | [Paper](https://arxiv.org/abs/2510.18135) |
+
+<sub>Publication details follow the manuscript bibliography. A paper appears in every subsection that discusses it.</sub>
 
 <a id="chapter-7"></a>
 
