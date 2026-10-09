@@ -40,6 +40,11 @@ These perspectives overlap. A method may appear in multiple sections when it con
   - [8.2. Action and Embodied Interaction](#chapter-8-2)
   - [8.3. Decision-Making, Planning and Coordination](#chapter-8-3)
   - [8.4. Feedback, Recovery and Capability Improvement](#chapter-8-4)
+  - [8.5. Representative Results and Mechanism-Level Evidence](#chapter-8-5)
+    - [8.5.1. Functional Coverage of the Available Evidence](#chapter-8-5-1)
+    - [8.5.2. From Model Capability to Reliable Task Execution](#chapter-8-5-2)
+    - [8.5.3. When Does Organizing an Executor Improve Performance?](#chapter-8-5-3)
+    - [8.5.4. The Agentic Evaluation Gap and Physical Evidence](#chapter-8-5-4)
 - [9. Challenges and Future Directions](#chapter-9)
 - [10. Conclusion](#chapter-10)
 
@@ -335,9 +340,9 @@ From interpreting execution outcomes to recovering tasks, retaining useful exper
 
 | Paper | Venue / Year | Links |
 | --- | --- | --- |
-| Deliberation for autonomous robots: A survey<br><sub>Classical autonomy foundation</sub> | Artificial Intelligence / 2017 | [DOI](https://doi.org/10.1016/j.artint.2014.11.003) |
+| Deliberation for autonomous robots: A survey | Artificial Intelligence / 2017 | [Paper](https://doi.org/10.1016/j.artint.2014.11.003) |
 | Inner monologue: Embodied reasoning through planning with language models | arXiv / 2022 | [Paper](https://arxiv.org/abs/2207.05608) |
-| Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections (DROC) | arXiv / 2023 | [Paper](https://arxiv.org/abs/2311.10678) |
+| Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections | ICRA / 2024 | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610455) |
 
 <a id="chapter-7-1"></a>
 
@@ -346,15 +351,15 @@ From interpreting execution outcomes to recovering tasks, retaining useful exper
 | Paper | Venue / Year | Links |
 | --- | --- | --- |
 | Inner monologue: Embodied reasoning through planning with language models | arXiv / 2022 | [Paper](https://arxiv.org/abs/2207.05608) |
-| Manipulate-Anything: Automating Real-World Robots using Vision-Language Models | arXiv / 2024 | [Paper](https://arxiv.org/abs/2406.18915) |
-| Towards the Harness of Embodied Agents (Thea) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.11246) |
-| LIV: Language-Image Representations and Rewards for Robotic Control<br><sub>Enabling representation / reward method</sub> | ICML / 2023 | [Paper](https://proceedings.mlr.press/v202/ma23b.html) |
-| RoboCLIP: One Demonstration is Enough to Learn Robot Policies<br><sub>Enabling reward method</sub> | arXiv / 2023 | [Paper](https://arxiv.org/abs/2310.07899) |
-| Vision Language Models are In-Context Value Learners (GVL)<br><sub>Enabling progress evaluator</sub> | ICLR / 2025 | [Paper](https://openreview.net/forum?id=friHAl5ofG) |
-| RL-VLM-F: Reinforcement Learning from Vision Language Foundation Model Feedback<br><sub>Enabling reward-learning method</sub> | arXiv / 2024 | [Paper](https://arxiv.org/abs/2402.03681) |
-| Real-World Offline Reinforcement Learning from Vision Language Model Feedback (Offline RL-VLM-F)<br><sub>Enabling reward-learning method</sub> | arXiv / 2024 | [Paper](https://arxiv.org/abs/2411.05273) |
-| RoboReward: General-Purpose Vision-Language Reward Models for Robotics<br><sub>Enabling reward model</sub> | arXiv / 2026 | [Paper](https://arxiv.org/abs/2601.00675) |
-| Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons<br><sub>Enabling reward model</sub> | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.02115) |
+| Manipulate-Anything: Automating Real-World Robots using Vision-Language Models | CoRL / 2025 | [Paper](https://proceedings.mlr.press/v270/duan25a.html) |
+| Towards the Harness of Embodied Agents | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.11246) |
+| LIV: Language-Image Representations and Rewards for Robotic Control | ICML / 2023 | [Paper](https://proceedings.mlr.press/v202/ma23b.html) |
+| RoboCLIP: One Demonstration is Enough to Learn Robot Policies | NeurIPS / 2023 | [Paper](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ae54ce310476218f26dd48c1626d5187-Abstract-Conference.html) |
+| Vision Language Models are In-Context Value Learners | ICLR / 2025 | [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/54854cf15a24fff9f5134a8641136fe4-Abstract-Conference.html) |
+| RL-VLM-F: Reinforcement Learning from Vision Language Foundation Model Feedback | ICML / 2024 | [Paper](https://proceedings.mlr.press/v235/wang24bn.html) |
+| Real-World Offline Reinforcement Learning from Vision Language Model Feedback | IROS / 2025 | [Paper](https://doi.org/10.1109/IROS60139.2025.11246918) |
+| RoboReward: General-Purpose Vision-Language Reward Models for Robotics | arXiv / 2026 | [Paper](https://arxiv.org/abs/2601.00675) |
+| Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons | RSS / 2026 | [Paper](https://roboticsproceedings.org/rss22/p140.html) |
 
 <a id="chapter-7-2"></a>
 
@@ -362,12 +367,12 @@ From interpreting execution outcomes to recovering tasks, retaining useful exper
 
 | Paper | Venue / Year | Links |
 | --- | --- | --- |
-| REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction | arXiv / 2023 | [Paper](https://arxiv.org/abs/2306.15724) |
-| AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation | arXiv / 2024 | [Paper](https://arxiv.org/abs/2410.00371) |
-| Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections (DROC) | arXiv / 2023 | [Paper](https://arxiv.org/abs/2311.10678) |
+| REFLECT: Summarizing Robot Experiences for Failure Explanation and Correction | CoRL / 2023 | [Paper](https://proceedings.mlr.press/v229/liu23g.html) |
+| AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation | ICLR / 2025 | [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/70a06501001e1820fd1eb9ee821302d2-Abstract-Conference.html) |
+| Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections | ICRA / 2024 | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610455) |
 | ASPIRE: Agentic /Skills Discovery for Robotics | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.00272) |
-| RACER: Rich Language-Guided Failure Recovery Policies for Imitation Learning | arXiv / 2024 | [Paper](https://arxiv.org/abs/2409.14674) |
-| CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation (CaP-Agent0) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.22435) |
+| RACER: Rich Language-Guided Failure Recovery Policies for Imitation Learning | ICRA / 2025 | [Paper](https://doi.org/10.1109/ICRA55743.2025.11127799) |
+| CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.22435) |
 | Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.08448) |
 | CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.26789) |
 
@@ -377,24 +382,20 @@ From interpreting execution outcomes to recovering tasks, retaining useful exper
 
 | Paper | Venue / Year | Links |
 | --- | --- | --- |
-| Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections (DROC) | arXiv / 2023 | [Paper](https://arxiv.org/abs/2311.10678) |
+| Distilling and Retrieving Generalizable Knowledge for Robot Manipulation via Language Corrections | ICRA / 2024 | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610455) |
+| Playful Agentic Robot Learning | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.19419) |
+| Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.18247) |
 | ASPIRE: Agentic /Skills Discovery for Robotics | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.00272) |
-| Playful Agentic Robot Learning (RATs) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.19419) |
-| Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.08448) |
-| Scaling Up and Distilling Down: Language-Guided Robot Skill Acquisition | arXiv / 2023 | [Paper](https://arxiv.org/abs/2307.14535) |
-| RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation | arXiv / 2023 | [Paper](https://arxiv.org/abs/2306.11706) |
-| Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement (VERITAS) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.18247) |
-| Bootstrap Your Own Skills: Learning to Solve New Tasks with Large Language Model Guidance (BOSS) | arXiv / 2023 | [Paper](https://arxiv.org/abs/2310.10021) |
-| ReWiND: Language-Guided Rewards Teach Robot Policies without New Demonstrations | arXiv / 2025 | [Paper](https://arxiv.org/abs/2505.10911) |
-| Precise and Dexterous Robotic Manipulation via Human-in-the-Loop Reinforcement Learning (HIL-SERL)<br><sub>Human-assisted learning method</sub> | arXiv / 2024 | [Paper](https://arxiv.org/abs/2410.21845) |
-| π*₀.₆: a VLA That Learns From Experience (RECAP) | arXiv / 2025 | [Paper](https://arxiv.org/abs/2511.14759) |
-| CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation (CaP-RL) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.22435) |
+| Scaling Up and Distilling Down: Language-Guided Robot Skill Acquisition | CoRL / 2023 | [Paper](https://proceedings.mlr.press/v229/ha23a.html) |
+| Bootstrap Your Own Skills: Learning to Solve New Tasks with Large Language Model Guidance | CoRL / 2023 | [Paper](https://proceedings.mlr.press/v229/zhang23a.html) |
+| CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.22435) |
 | VLAW: Iterative Co-Improvement of Vision-Language-Action Policy and World Model | arXiv / 2026 | [Paper](https://arxiv.org/abs/2602.12063) |
-| A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning (DAgger)<br><sub>Foundational imitation-learning method</sub> | AISTATS / 2011 | [Paper](https://proceedings.mlr.press/v15/ross11a.html) |
-| HG-DAgger: Interactive Imitation Learning with Human Experts<br><sub>Foundational imitation-learning method</sub> | arXiv / 2018 | [Paper](https://arxiv.org/abs/1810.02890) |
-| ThriftyDAgger: Budget-Aware Novelty and Risk Gating for Interactive Imitation Learning<br><sub>Foundational imitation-learning method</sub> | arXiv / 2021 | [Paper](https://arxiv.org/abs/2109.08273) |
-| Efficient Online Reinforcement Learning with Offline Data (RLPD)<br><sub>Foundational RL method</sub> | arXiv / 2023 | [Paper](https://arxiv.org/abs/2302.02948) |
-| ETA: A New Agentic Paradigm for Embodied Tasks (OpenETA) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.03924) |
+| Precise and dexterous robotic manipulation via human-in-the-loop reinforcement learning | Science Robotics / 2025 | [Paper](https://doi.org/10.1126/scirobotics.ads5033) |
+| $\pi^*_0.6$: a VLA That Learns From Experience | arXiv / 2025 | [Paper](https://arxiv.org/abs/2511.14759) |
+| A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning | Proceedings of the Fourteenth International Conference on Artificial Intelligence and Statistics / 2011 | [Paper](https://proceedings.mlr.press/v15/ross11a.html) |
+| HG-DAgger: Interactive Imitation Learning with Human Experts | ICRA / 2019 | [Paper](https://doi.org/10.1109/ICRA.2019.8793698) |
+| ThriftyDAgger: Budget-Aware Novelty and Risk Gating for Interactive Imitation Learning | CoRL / 2022 | [Paper](https://proceedings.mlr.press/v164/hoque22a.html) |
+| ETA: A New Agentic Paradigm for Embodied Tasks | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.03924) |
 
 <a id="chapter-7-4"></a>
 
@@ -402,113 +403,117 @@ From interpreting execution outcomes to recovering tasks, retaining useful exper
 
 | Paper | Venue / Year | Links |
 | --- | --- | --- |
-| AutoRT: Embodied foundation models for large scale orchestration of robotic agents | arXiv / 2024 | [Paper](https://arxiv.org/abs/2401.12963) |
-| Playful Agentic Robot Learning (RATs) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.19419) |
-| Robot Fine-Tuning Made Easy: Pre-Training Rewards and Policies for Autonomous Real-World Reinforcement Learning (RoboFuME) | arXiv / 2023 | [Paper](https://arxiv.org/abs/2310.15145) |
+| Autort: Embodied foundation models for large scale orchestration of robotic agents | arXiv / 2024 | [Paper](https://arxiv.org/abs/2401.12963) |
+| Playful Agentic Robot Learning | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.19419) |
 | RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.11558) |
-| Eureka: Human-Level Reward Design via Coding Large Language Models | arXiv / 2023 | [Paper](https://arxiv.org/abs/2310.12931) |
-| DrEureka: Language Model Guided Sim-To-Real Transfer | arXiv / 2024 | [Paper](https://arxiv.org/abs/2406.01967) |
+| Eureka: Human-Level Reward Design via Coding Large Language Models | ICLR / 2024 | [Paper](https://proceedings.iclr.cc/paper_files/paper/2024/hash/70c26937fbf3d4600b69a129031b66ec-Abstract-Conference.html) |
+| DrEureka: Language Model Guided Sim-To-Real Transfer | RSS / 2024 | [Paper](https://roboticsproceedings.org/rss20/p094.html) |
 | HARBOR: A Harness Framework for Agentic Robot Reinforcement Learning | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.08610) |
 | ENPIRE: Agentic Robot Policy Self-Improvement in the Real World | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.19980) |
+| Bootstrap Your Own Skills: Learning to Solve New Tasks with Large Language Model Guidance | CoRL / 2023 | [Paper](https://proceedings.mlr.press/v229/zhang23a.html) |
 | ASPIRE: Agentic /Skills Discovery for Robotics | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.00272) |
-| Bootstrap Your Own Skills: Learning to Solve New Tasks with Large Language Model Guidance (BOSS) | arXiv / 2023 | [Paper](https://arxiv.org/abs/2310.10021) |
-| Leave no Trace: Learning to Reset for Safe and Autonomous Reinforcement Learning<br><sub>Enabling reset-learning method</sub> | arXiv / 2017 | [Paper](https://arxiv.org/abs/1711.06782) |
-| SERL: A Software Suite for Sample-Efficient Robotic Reinforcement Learning<br><sub>Supporting RL infrastructure</sub> | arXiv / 2024 | [Paper](https://arxiv.org/abs/2401.16013) |
-| Self-Evolving Embodied Agents via Skill-Harness Evolution (SHAPER) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.11350) |
-| ETA: A New Agentic Paradigm for Embodied Tasks (OpenETA) | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.03924) |
-| A Self-Improving Coding Agent (SICA)<br><sub>General agent; software-task evidence</sub> | arXiv / 2025 | [Paper](https://arxiv.org/abs/2504.15228v2) |
-| Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents<br><sub>General agent; software-task evidence</sub> | arXiv / 2025 | [Paper](https://arxiv.org/abs/2505.22954v1) |
-| Hyperagents<br><sub>General agent; includes simulated robot reward design</sub> | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.19461v1) |
+| Leave no Trace: Learning to Reset for Safe and Autonomous Reinforcement Learning | ICLR / 2018 | [Paper](https://openreview.net/forum?id=S1vuO-bCW) |
+| Robot Fine-Tuning Made Easy: Pre-Training Rewards and Policies for Autonomous Real-World Reinforcement Learning | ICRA / 2024 | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610421) |
+| SERL: A Software Suite for Sample-Efficient Robotic Reinforcement Learning | ICRA / 2024 | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610040) |
+| Self-Evolving Embodied Agents via Skill-Harness Evolution | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.11350) |
+| Darwin G\"odel Machine: Open-Ended Evolution of Self-Improving Agents | arXiv / 2025 | [Paper](https://arxiv.org/abs/2505.22954v1) |
+| Hyperagents | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.19461v1) |
+| ETA: A New Agentic Paradigm for Embodied Tasks | arXiv / 2026 | [Paper](https://arxiv.org/abs/2608.03924) |
+| A Self-Improving Coding Agent | arXiv / 2025 | [Paper](https://arxiv.org/abs/2504.15228v2) |
 | RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.27612v1) |
 | What Stops Recursive Self-Improvement in Robotics? Lessons from 123 Rounds of Agentic Skill Discovery | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.31760v1) |
 
-<sub>Publication details follow the manuscript bibliography.</sub>
+---
 
 <a id="chapter-8"></a>
 
 ## 8. Benchmarks and Evaluation
 
+Benchmarks organized by the capabilities they evaluate, followed by representative results and evidence scope.
+
 <a id="chapter-8-1"></a>
 
 ### 8.1 Perception and State Representation
 
-| Paper / Benchmark | Venue / Year | Links |
+| Paper | Venue / Year | Links |
 | --- | --- | --- |
-| ScanQA: 3D question answering for spatial scene understanding | CVPR / 2022 | [Paper](https://arxiv.org/abs/2112.10482) |
-| SQA3D: Situated question answering in 3D scenes | arXiv / 2022 | [Paper](https://arxiv.org/abs/2210.07474) |
+| Scanqa: 3d question answering for spatial scene understanding | CVPR / 2022 | [Paper](https://openaccess.thecvf.com/content/CVPR2022/html/Azuma_ScanQA_3D_Question_Answering_for_Spatial_Scene_Understanding_CVPR_2022_paper.html) |
+| SQA3D: Situated Question Answering in 3D Scenes | ICLR / 2023 | [Paper](https://openreview.net/forum?id=IDJx97BC38) |
 | OpenEQA: Embodied Question Answering in the Era of Foundation Models | CVPR / 2024 | [Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Majumdar_OpenEQA_Embodied_Question_Answering_in_the_Era_of_Foundation_Models_CVPR_2024_paper.html) |
 | ESI-Bench: Towards Embodied Spatial Intelligence that Closes the Perception-Action Loop | arXiv / 2026 | [Paper](https://arxiv.org/abs/2605.18746v2) |
-| **R2R**: Vision-and-Language Navigation: Interpreting Visually-Grounded Navigation Instructions in Real Environments | arXiv / 2018 | [Paper](https://arxiv.org/abs/1711.07280v3) |
-| REVERIE: Remote Embodied Visual Referring Expression in Real Indoor Environments | arXiv / 2020 | [Paper](https://arxiv.org/abs/1904.10151v2) |
-| GOAT-Bench: A Benchmark for Multi-Modal Lifelong Navigation | arXiv / 2024 | [Paper](https://arxiv.org/abs/2404.06609) |
+| Vision-and-Language Navigation: Interpreting Visually-Grounded Navigation Instructions in Real Environments | CVPR / 2018 | [Paper](https://openaccess.thecvf.com/content_cvpr_2018/html/Anderson_Vision-and-Language_Navigation_Interpreting_CVPR_2018_paper.html) |
+| REVERIE: Remote Embodied Visual Referring Expression in Real Indoor Environments | CVPR / 2020 | [Paper](https://openaccess.thecvf.com/content_CVPR_2020/html/Qi_REVERIE_Remote_Embodied_Visual_Referring_Expression_in_Real_Indoor_Environments_CVPR_2020_paper.html) |
+| GOAT-Bench: A Benchmark for Multi-Modal Lifelong Navigation | CVPR / 2024 | [Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Khanna_GOAT-Bench_A_Benchmark_for_Multi-Modal_Lifelong_Navigation_CVPR_2024_paper.html) |
 | On Evaluation of Embodied Navigation Agents | arXiv / 2018 | [Paper](https://arxiv.org/abs/1807.06757v1) |
 | RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.01229) |
 | MEMOBench: A Process Level Memory Benchmark for Robotic Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.07047) |
 | RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark | arXiv / 2026 | [Paper](https://arxiv.org/abs/2605.10921) |
-| RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.04639) |
+| RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies | ICML / 2026 | [Paper](https://proceedings.mlr.press/v306/dai26c.html) |
 | MIKASA-Robo-VLA: Benchmarking Memory in VLA Models for Long-Horizon Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2610.00604v1) |
 
 <a id="chapter-8-2"></a>
 
 ### 8.2 Action and Embodied Interaction
 
-| Paper / Benchmark | Venue / Year | Links |
+| Paper | Venue / Year | Links |
 | --- | --- | --- |
-| RLBench: The Robot Learning Benchmark & Learning Environment | arXiv / 2019 | [Paper](https://arxiv.org/abs/1909.12271) |
-| ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI | arXiv / 2024 | [Paper](https://arxiv.org/abs/2410.00425) |
-| ClevrSkills: Compositional Language and Visual Reasoning in Robotics | arXiv / 2024 | [Paper](https://arxiv.org/abs/2411.09052) |
-| CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks | arXiv / 2021 | [Paper](https://arxiv.org/abs/2112.03227) |
-| **VIMA-Bench**: VIMA: General Robot Manipulation with Multimodal Prompts | arXiv / 2022 | [Paper](https://arxiv.org/abs/2210.03094) |
-| RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots | arXiv / 2024 | [Paper](https://arxiv.org/abs/2406.02523) |
-| RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.04356) |
+| RLBench: The Robot Learning Benchmark & Learning Environment | ICRA / 2020 | [Paper](https://doi.org/10.1109/LRA.2020.2974707) |
+| Demonstrating GPU Parallelized Robot Simulation and Rendering for Generalizable Embodied AI with ManiSkill3 | RSS / 2025 | [Paper](https://roboticsproceedings.org/rss21/p021.html) |
+| ClevrSkills: Compositional Language And Visual Reasoning in Robotics | NeurIPS / 2024 | [Paper](https://proceedings.neurips.cc/paper_files/paper/2024/hash/439539557e9ba0d04055773ff1f3241c-Abstract-Datasets_and_Benchmarks_Track.html) |
+| CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks | IEEE RA-L / 2022 | [Paper](https://doi.org/10.1109/LRA.2022.3180108) |
+| VIMA: Robot Manipulation with Multimodal Prompts | ICML / 2023 | [Paper](https://proceedings.mlr.press/v202/jiang23b.html) |
+| RoboCasa: Large-Scale Simulation of Household Tasks for Generalist Robots | RSS / 2024 | [Paper](https://roboticsproceedings.org/rss20/p050.html) |
+| RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots | ICLR / 2026 | [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05003fdb1e9562ab0c0a9719ea4de10-Abstract-Conference.html) |
 | BEHAVIOR-1K: A Human-Centered, Embodied AI Benchmark with 1,000 Everyday Activities and Realistic Simulation | arXiv / 2024 | [Paper](https://arxiv.org/abs/2403.09227) |
 | RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation | arXiv / 2025 | [Paper](https://arxiv.org/abs/2506.18088) |
 | RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.04434v1) |
 | DuoBench: A Reproducible Benchmark for Bimanual Manipulation in Simulation and the Real World | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.11901v1) |
 | RoboEval: Where Robotic Manipulation Meets Structured and Scalable Evaluation | arXiv / 2025 | [Paper](https://arxiv.org/abs/2507.00435v2) |
-| **HomeRobot OVMM**: HomeRobot: Open-Vocabulary Mobile Manipulation | arXiv / 2023 | [Paper](https://arxiv.org/abs/2306.11565v2) |
-| BiGym: A Demo-Driven Mobile Bi-Manual Manipulation Benchmark | arXiv / 2024 | [Paper](https://chernyadev.github.io/bigym/static/paper/bigym_paper.pdf) |
-| DexArt: Benchmarking Generalizable Dexterous Manipulation with Articulated Objects | arXiv / 2023 | [Paper](https://arxiv.org/abs/2305.05706v1) |
-| FurnitureBench: Reproducible Real-World Benchmark for Long-Horizon Complex Manipulation | arXiv / 2023 | [Paper](https://arxiv.org/abs/2305.12821v1) |
-| FMB: a Functional Manipulation Benchmark for Generalizable Robotic Learning | arXiv / 2024 | [Paper](https://arxiv.org/abs/2401.08553v3) |
-| THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation | arXiv / 2024 | [Paper](https://arxiv.org/abs/2402.08191) |
+| HomeRobot: Open-Vocabulary Mobile Manipulation | CoRL / 2023 | [Paper](https://proceedings.mlr.press/v229/yenamandra23a.html) |
+| BiGym: A Demo-Driven Mobile Bi-Manual Manipulation Benchmark | CoRL / 2025 | [Paper](https://proceedings.mlr.press/v270/chernyadev25a.html) |
+| DexArt: Benchmarking Generalizable Dexterous Manipulation With Articulated Objects | CVPR / 2023 | [Paper](https://openaccess.thecvf.com/content/CVPR2023/html/Bao_DexArt_Benchmarking_Generalizable_Dexterous_Manipulation_With_Articulated_Objects_CVPR_2023_paper.html) |
+| FurnitureBench: Reproducible Real-World Benchmark for Long-Horizon Complex Manipulation | RSS / 2023 | [Paper](https://roboticsproceedings.org/rss19/p041.html) |
+| FMB: A functional manipulation benchmark for generalizable robotic learning | The International Journal of Robotics Research / 2025 | [Paper](https://doi.org/10.1177/02783649241276017) |
+| RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments | arXiv / 2026 | [Paper](https://arxiv.org/abs/2610.10409v1) |
+| THE COLOSSEUM: A Benchmark for Evaluating Generalization for Robotic Manipulation | RSS / 2024 | [Paper](https://www.roboticsproceedings.org/rss20/p133.html) |
 | LIBERO-PRO: Towards Robust and Fair Evaluation of Vision-Language-Action Models Beyond Memorization | arXiv / 2025 | [Paper](https://arxiv.org/abs/2510.03827) |
 | LIBERO-Plus: A Progressive Robustness Benchmark for Visual-Language-Action Models | CVPR / 2026 | [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html) |
-| **SIMPLER**: Evaluating Real-World Robot Manipulation Policies in Simulation | arXiv / 2024 | [Paper](https://arxiv.org/abs/2405.05941) |
+| Evaluating Real-World Robot Manipulation Policies in Simulation | CoRL / 2025 | [Paper](https://proceedings.mlr.press/v270/li25c.html) |
 | REALM: A Real-to-Sim Validated Benchmark for Generalization in Robotic Manipulation | arXiv / 2025 | [Paper](https://arxiv.org/abs/2512.19562v1) |
-| RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies | arXiv / 2025 | [Paper](https://arxiv.org/abs/2506.18123v1) |
+| RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies | CoRL / 2025 | [Paper](https://proceedings.mlr.press/v305/atreya25a.html) |
 
 <a id="chapter-8-3"></a>
 
 ### 8.3 Decision-Making, Planning and Coordination
 
-| Paper / Benchmark | Venue / Year | Links |
+| Paper | Venue / Year | Links |
 | --- | --- | --- |
-| Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making | NeurIPS (Datasets and Benchmarks) / 2024 | [Paper](https://arxiv.org/abs/2410.07166) · [DOI](https://doi.org/10.52202/079017-3188) |
-| EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents | ICML / 2025 | [Paper](https://arxiv.org/abs/2502.09560) |
+| Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making | NeurIPS / 2024 | [Paper](https://doi.org/10.52202/079017-3188) |
+| EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents | ICML / 2025 | [Paper](https://proceedings.mlr.press/v267/yang25f.html) |
 | EmbodiedEval: Evaluate Multimodal LLMs as Embodied Agents | arXiv / 2025 | [Paper](https://arxiv.org/abs/2501.11858v1) |
-| VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks | arXiv / 2024 | [Paper](https://arxiv.org/abs/2412.18194) |
-| ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks | arXiv / 2019 | [Paper](https://arxiv.org/abs/1912.01734) |
-| ALFWorld: Aligning Text and Embodied Environments for Interactive Learning | arXiv / 2021 | [Paper](https://arxiv.org/abs/2010.03768v2) |
-| RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation | arXiv / 2025 | [Paper](https://arxiv.org/abs/2506.06677v2) |
-| **CaP-Bench (CaP-X)**: CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.22435) |
-| **DynAfford (ADAPT)**: ADAPT: Benchmarking Commonsense Planning under Unspecified Affordance Constraints | arXiv / 2026 | [Paper](https://arxiv.org/abs/2604.14902v2) |
+| VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks | ICCV / 2025 | [Paper](https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_VLABench_A_Large-Scale_Benchmark_for_Language-Conditioned_Robotics_Manipulation_with_Long-Horizon_ICCV_2025_paper.html) |
+| ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks | CVPR / 2020 | [Paper](https://openaccess.thecvf.com/content_CVPR_2020/html/Shridhar_ALFRED_A_Benchmark_for_Interpreting_Grounded_Instructions_for_Everyday_Tasks_CVPR_2020_paper.html) |
+| ALFWorld: Aligning Text and Embodied Environments for Interactive Learning | ICLR / 2021 | [Paper](https://openreview.net/forum?id=OIX0YcCdTn) |
+| RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation | NeurIPS / 2025 | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/aed3899aa23ae06868aeb2e2a856485d-Abstract-Datasets_and_Benchmarks_Track.html) |
+| CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.22435) |
+| ADAPT: Benchmarking Commonsense Planning under Unspecified Affordance Constraints | arXiv / 2026 | [Paper](https://arxiv.org/abs/2604.14902v2) |
+| What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.10267) |
 | WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models | arXiv / 2026 | [Paper](https://arxiv.org/abs/2602.08971) |
 | RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2604.19092v2) |
-| PARTNR: A Benchmark for Planning and Reasoning in Embodied Multi-agent Tasks | ICLR / 2025 | [Paper](https://openreview.net/forum?id=T5QLRRHyL1) · [arXiv](https://arxiv.org/abs/2411.00081) |
-| TEACh: Task-driven Embodied Agents that Chat | arXiv / 2021 | [Paper](https://arxiv.org/abs/2110.00534) |
-| **CVDN / NDH**: Vision-and-Dialog Navigation | arXiv / 2019 | [Paper](https://arxiv.org/abs/1907.04957v3) |
-| **RoCoBench**: RoCo: Dialectic Multi-Robot Collaboration with Large Language Models | arXiv / 2023 | [Paper](https://arxiv.org/abs/2307.04738v1) |
-| **Habitat-MAS**: EMOS: Embodiment-aware Heterogeneous Multi-robot Operating System with LLM Agents | arXiv / 2024 | [Paper](https://arxiv.org/abs/2410.22662v1) |
-| **NIABench**: Assistance Without Interruption: A Benchmark and LLM-based Framework for Non-Intrusive Human-Robot Assistance | arXiv / 2026 | [Paper](https://arxiv.org/abs/2605.01368v1) |
+| PARTNR: A Benchmark for Planning and Reasoning in Embodied Multi-agent Tasks | ICLR / 2025 | [Paper](https://openreview.net/forum?id=T5QLRRHyL1) |
+| TEACh: Task-Driven Embodied Agents That Chat | AAAI / 2022 | [Paper](https://doi.org/10.1609/aaai.v36i2.20097) |
+| Vision-and-Dialog Navigation | CoRL / 2020 | [Paper](https://proceedings.mlr.press/v100/thomason20a.html) |
+| RoCo: Dialectic Multi-Robot Collaboration with Large Language Models | ICRA / 2024 | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610855) |
+| EMOS: Embodiment-aware Heterogeneous Multi-robot Operating System with LLM Agents | ICLR / 2025 | [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/8ec46cecdae5407662899c5f6698cd8b-Abstract-Conference.html) |
+| Assistance Without Interruption: A Benchmark and LLM-based Framework for Non-Intrusive Human-Robot Assistance | arXiv / 2026 | [Paper](https://arxiv.org/abs/2605.01368v1) |
 
 <a id="chapter-8-4"></a>
 
 ### 8.4 Feedback, Recovery and Capability Improvement
 
-| Paper / Benchmark | Venue / Year | Links |
+| Paper | Venue / Year | Links |
 | --- | --- | --- |
-| RoboVQA: Multimodal Long-Horizon Reasoning for Robotics | arXiv / 2023 | [Paper](https://arxiv.org/abs/2311.00899) |
+| RoboVQA: Multimodal Long-Horizon Reasoning for Robotics | ICRA / 2024 | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610216) |
 | Same Trajectory, Contradictory Rewards (ROBORMBENCH): Paraphrase Fragility in Vision Language Reward Models | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.05401) |
 | REPAIR-Bench: A Benchmark for Robot Error Perception And Interaction Recovery | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.29937v1) |
 | SafeManip: A Property-Driven Benchmark for Temporal Safety Evaluation in Robotic Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2605.12386v1) |
@@ -516,9 +521,73 @@ From interpreting execution outcomes to recovering tasks, retaining useful exper
 | LIBERO-RECOVER: Beyond Task Success Towards Failure Recovery in Robotic Manipulation Models | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.05178) |
 | RoboRecover: Benchmarking Robot Policy Recovery under Execution Deviations | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.28952v1) |
 | AgenticLab: A Real-World Robot Agent Platform that Can See, Think, and Act | arXiv / 2026 | [Paper](https://arxiv.org/abs/2602.01662v3) |
-| LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning | arXiv / 2023 | [Paper](https://arxiv.org/abs/2306.03310) |
-| Continual World: A Robotic Benchmark For Continual Reinforcement Learning | arXiv / 2021 | [Paper](https://arxiv.org/abs/2105.10919v3) |
-| **RoboCasa365: lifelong**: RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.04356) |
+| LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning | NeurIPS / 2023 | [Paper](https://proceedings.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html) |
+| Continual World: A Robotic Benchmark For Continual Reinforcement Learning | NeurIPS / 2021 | [Paper](https://proceedings.neurips.cc/paper_files/paper/2021/hash/ef8446f35513a8d6aa2308357a268a7e-Abstract.html) |
+| RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots | ICLR / 2026 | [Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05003fdb1e9562ab0c0a9719ea4de10-Abstract-Conference.html) |
+| CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.26789) |
+| Playful Agentic Robot Learning | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.19419) |
+| Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.18247) |
+| Bootstrap Your Own Skills: Learning to Solve New Tasks with Large Language Model Guidance | CoRL / 2023 | [Paper](https://proceedings.mlr.press/v229/zhang23a.html) |
+| ENPIRE: Agentic Robot Policy Self-Improvement in the Real World | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.19980) |
+
+<a id="chapter-8-5"></a>
+
+### 8.5 Representative Results and Mechanism-Level Evidence
+
+
+<a id="chapter-8-5-1"></a>
+
+#### 8.5.1 Functional Coverage of the Available Evidence
+
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| OpenEQA: Embodied Question Answering in the Era of Foundation Models | CVPR / 2024 | [Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Majumdar_OpenEQA_Embodied_Question_Answering_in_the_Era_of_Foundation_Models_CVPR_2024_paper.html) |
+| ESI-Bench: Towards Embodied Spatial Intelligence that Closes the Perception-Action Loop | arXiv / 2026 | [Paper](https://arxiv.org/abs/2605.18746v2) |
+| GOAT-Bench: A Benchmark for Multi-Modal Lifelong Navigation | CVPR / 2024 | [Paper](https://openaccess.thecvf.com/content/CVPR2024/html/Khanna_GOAT-Bench_A_Benchmark_for_Multi-Modal_Lifelong_Navigation_CVPR_2024_paper.html) |
+| RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies | ICML / 2026 | [Paper](https://proceedings.mlr.press/v306/dai26c.html) |
+| EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents | ICML / 2025 | [Paper](https://proceedings.mlr.press/v267/yang25f.html) |
+| CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2603.22435) |
+| LIBERO-Agent: Evaluating General-Purpose Agents for Direct Embodied Manipulation | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.39507) |
+| RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies | arXiv / 2026 | [Paper](https://arxiv.org/abs/2607.04434v1) |
+| Opus 5.5 on RoboDojo-RC Tier 1 | Project / public report / 2026 | [Paper](https://robocurve.org/opus-5-5-robodojo-rc-tier-1/) |
+| RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments | arXiv / 2026 | [Paper](https://arxiv.org/abs/2610.10409v1) |
+| EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.27308v2) |
+| Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making | NeurIPS / 2024 | [Paper](https://doi.org/10.52202/079017-3188) |
+| PARTNR: A Benchmark for Planning and Reasoning in Embodied Multi-agent Tasks | ICLR / 2025 | [Paper](https://openreview.net/forum?id=T5QLRRHyL1) |
+| RoCo: Dialectic Multi-Robot Collaboration with Large Language Models | ICRA / 2024 | [Paper](https://doi.org/10.1109/ICRA57147.2024.10610855) |
+| RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation | NeurIPS / 2025 | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/aed3899aa23ae06868aeb2e2a856485d-Abstract-Datasets_and_Benchmarks_Track.html) |
+| REPAIR-Bench: A Benchmark for Robot Error Perception And Interaction Recovery | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.29937v1) |
+| AgenticLab: A Real-World Robot Agent Platform that Can See, Think, and Act | arXiv / 2026 | [Paper](https://arxiv.org/abs/2602.01662v3) |
+| LIBERO-RECOVER: Beyond Task Success Towards Failure Recovery in Robotic Manipulation Models | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.05178) |
+| RoboRecover: Benchmarking Robot Policy Recovery under Execution Deviations | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.28952v1) |
+| LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning | NeurIPS / 2023 | [Paper](https://proceedings.neurips.cc/paper_files/paper/2023/hash/8c3c666820ea055a77726d66fc7d447f-Abstract-Datasets_and_Benchmarks.html) |
+
+<a id="chapter-8-5-2"></a>
+
+#### 8.5.2 From Model Capability to Reliable Task Execution
+
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| RobotWorld: Benchmarking Multimodal Agents for Robot Use Across Diverse Tasks and Embodiments | arXiv / 2026 | [Paper](https://arxiv.org/abs/2610.10409v1) |
+| RoboDojo Official Leaderboard | Project / public report / 2026 | [Paper](https://robodojo-benchmark.com/leaderboard) |
+| An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.24170) |
+
+<a id="chapter-8-5-3"></a>
+
+#### 8.5.3 When Does Organizing an Executor Improve Performance?
+
+| Paper | Venue / Year | Links |
+| --- | --- | --- |
+| Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies | arXiv / 2026 | [Paper](https://arxiv.org/abs/2609.38537) |
+| What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents | arXiv / 2026 | [Paper](https://arxiv.org/abs/2606.10267) |
+| RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation | NeurIPS / 2025 | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/aed3899aa23ae06868aeb2e2a856485d-Abstract-Datasets_and_Benchmarks_Track.html) |
+
+<a id="chapter-8-5-4"></a>
+
+#### 8.5.4 The Agentic Evaluation Gap and Physical Evidence
+
+
+---
 
 <a id="chapter-9"></a>
 
