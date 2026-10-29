@@ -4,8 +4,6 @@ A literature companion to **Agentic Robotics: A Survey**, organized around four 
 
 These perspectives overlap. A work may appear in multiple sections when it supports different functional discussions. The organization is a reading map, not an exclusive classification or a fixed execution sequence.
 
-**Manuscript alignment:** 29 October 2026. This companion follows the manuscript’s nine-section structure and includes all **257 distinct cited references**, including references in tables and captions. Entries are deduplicated within each section.
-
 **Reading the references:** Publication links lead to publisher or official proceedings records where identified; arXiv links provide preprints or the specific versions discussed in the manuscript. Books, software, specifications, and project reports are labeled accordingly. Years follow the cited publication record and may differ from the conference event year or the initial arXiv submission year. Inclusion does not imply that every listed resource is peer reviewed.
 
 <!-- Source manuscript revision: 75ad36190045198bc44bb06616bc8188e964986c; bibliography keys are retained in HTML comments for traceability. -->
