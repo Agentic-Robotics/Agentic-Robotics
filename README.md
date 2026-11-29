@@ -1,11 +1,15 @@
 # Agentic Robotics: A Functional Perspective
 
 <p align="center">
-  Shaoli&nbsp;Hu<sup>1,*</sup>, Kaichen&nbsp;Zhou<sup>2,3,*</sup>, Xuan&nbsp;Qi<sup>4,*</sup>, Yuhong&nbsp;Zhao<sup>1,*</sup>, Yue&nbsp;Ma<sup>1</sup>, Feng&nbsp;Chen<sup>5</sup>, Yuelei&nbsp;Li<sup>6</sup>, Zhuoyang&nbsp;Liu<sup>7</sup>, Ao&nbsp;Qu<sup>2</sup>, Mazeyu&nbsp;Ji<sup>1</sup>, Ruihai&nbsp;Wu<sup>6</sup>, Xiaomeng&nbsp;Hu<sup>8</sup>, Zhiqin&nbsp;Yang<sup>1</sup>, Chenxin&nbsp;Li<sup>8</sup>, Tsung-Yi&nbsp;Ho<sup>8</sup>, Zhiyong&nbsp;Fan<sup>1</sup>, Qifeng&nbsp;Chen<sup>1</sup>, Jinhua&nbsp;Zhao<sup>2</sup>, Wenhan&nbsp;Luo<sup>1</sup>, Mengyu&nbsp;Wang<sup>3</sup>, Paul&nbsp;Liang<sup>2</sup>, Fangneng&nbsp;Zhan<sup>1</sup>
+  Shaoli&nbsp;Hu<sup>1,*</sup>, Kaichen&nbsp;Zhou<sup>2,3,*</sup>, Xuan&nbsp;Qi<sup>4,*</sup>, Yuhong&nbsp;Zhao<sup>1,*</sup>, Yue&nbsp;Ma<sup>1</sup>, Feng&nbsp;Chen<sup>5</sup>, Yuelei&nbsp;Li<sup>6</sup>, Zhuoyang&nbsp;Liu<sup>7</sup>, Ao&nbsp;Qu<sup>2</sup>, Mazeyu&nbsp;Ji<sup>1</sup>, Ruihai&nbsp;Wu<sup>6</sup>, Xiaomeng&nbsp;Hu<sup>8</sup>, Zhiqin&nbsp;Yang<sup>1</sup>, Chenxin&nbsp;Li<sup>8</sup>, Tsung-Yi&nbsp;Ho<sup>8</sup>, Zhiyong&nbsp;Fan<sup>1</sup>, Qifeng&nbsp;Chen<sup>1</sup>, Jinhua&nbsp;Zhao<sup>2</sup>, Wenhan&nbsp;Luo<sup>1</sup>, Mengyu&nbsp;Wang<sup>3</sup>, Paul&nbsp;Liang<sup>2</sup>, Fangneng&nbsp;Zhan<sup>1,✉</sup>
 </p>
 
 <p align="center">
   <sup>1</sup>&nbsp;HKUST &nbsp; <sup>2</sup>&nbsp;MIT &nbsp; <sup>3</sup>&nbsp;Harvard &nbsp; <sup>4</sup>&nbsp;UW &nbsp; <sup>5</sup>&nbsp;HKU &nbsp; <sup>6</sup>&nbsp;Caltech &nbsp; <sup>7</sup>&nbsp;UC Berkeley &nbsp; <sup>8</sup>&nbsp;CUHK
+</p>
+
+<p align="center">
+  ✉ Corresponding author: Fangneng Zhan (<a href="mailto:fnzhan@ust.hk">fnzhan@ust.hk</a>)
 </p>
 
 <p align="center">
