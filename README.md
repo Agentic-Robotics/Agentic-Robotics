@@ -112,32 +112,9 @@ Partial observability requires a robot to reason from incomplete observations an
 
 As a cup moves out of view, the robot can update its belief about the cup’s location and use an option to control its actions until termination, interruption, or timeout.
 
-```math
-b_t(s) = \Pr(s_t=s\mid h_t),
-\tag{1}
-```
-
-```math
-b_{t+1}(s') \propto Z(o_{t+1}\mid s',a_t)
-\sum_{s\in\mathcal{S}}T(s'\mid s,a_t)b_t(s),
-\tag{2}
-```
-
-```math
-\begin{aligned}
-\omega_k&\sim\mu(\cdot\mid h_{\tau_k},g),\qquad \omega_k\in\Omega,\\
-a_t&\sim\pi_{\omega_k}(\cdot\mid h_t),\qquad \tau_k\le t<\tau_{k+1}.
-\end{aligned}
-\tag{3}
-```
-
-```math
-\begin{aligned}
-\tau_{k+1}=\min\bigl\{\,t>\tau_k:\ &\beta_{\omega_k}(h_{\tau_k:t})=1\\
-&\lor\ e_t\in\mathcal{E}\ \lor\ t-\tau_k\ge\Delta\,\bigr\}.
-\end{aligned}
-\tag{4}
-```
+<p align="center">
+  <img src="assets/equations/section-2.svg" width="401" alt="Belief given interaction history, discrete belief update, option selection and primitive actions, and the next decision time (equations 1–4).">
+</p>
 
 </details>
 
@@ -213,15 +190,9 @@ Perception and memory make environmental information available for decisions. Th
 
 A new camera view updates the robot’s memory of the scene, and the placement goal guides which details it retrieves about the cup and shelf.
 
-```math
-m_t=u(m_{t-1},o_t,a_{t-1}).
-\tag{5}
-```
-
-```math
-c_t=q(m_t,g).
-\tag{6}
-```
+<p align="center">
+  <img src="assets/equations/section-3.svg" width="214" alt="The maintained state is updated from the previous state, observation, and action. The goal selects decision context from that state (equations 5 and 6).">
+</p>
 
 <a id="chapter-3-1"></a>
 
@@ -294,11 +265,9 @@ An agent must relate an intended operation to available execution capabilities a
 
 During a grasp, the skill uses its invocation parameters and the interaction history to produce each primitive action until the next decision.
 
-```math
-a_t\sim\pi_{\omega_k}(\cdot\mid h_t,\xi_k),\qquad
-\tau_k\le t<\tau_{k+1}.
-\tag{7}
-```
+<p align="center">
+  <img src="assets/equations/section-4.svg" width="325" alt="The option policy generates primitive actions from history and invocation parameters until the next decision (equation 7).">
+</p>
 
 <a id="chapter-4-1"></a>
 
@@ -362,10 +331,9 @@ Decision-making connects available actions to task goals. The survey examines pr
 
 Given the goal and the current scene context, the robot selects a skill and its parameters together, such as a grasp and a target pose.
 
-```math
-(\omega_k,\xi_k)\sim\mu(\cdot\mid c_{\tau_k},g),\qquad \omega_k\in\Omega.
-\tag{8}
-```
+<p align="center">
+  <img src="assets/equations/section-5.svg" width="302" alt="The high-level policy selects an option and its parameters given decision context and goal (equation 8).">
+</p>
 
 | Paper / resource | Publication / year | Links |
 | --- | --- | --- |
@@ -476,15 +444,9 @@ Execution feedback supports outcome assessment, correction of the current task, 
 
 The robot can assess whether the cup reached the shelf during this attempt and use evidence from experience to update a skill for later tasks.
 
-```math
-y_t=\mathcal{V}(h_{\tau_k:t},g,\omega_k,\xi_k).
-\tag{9}
-```
-
-```math
-\Theta_{j+1}=U_j(\Theta_j,\mathcal{D}_j).
-\tag{10}
-```
+<p align="center">
+  <img src="assets/equations/section-6.svg" width="220" alt="Execution assessment: yₜ = 𝒱(history, goal, option, parameters). Retained update: Θⱼ₊₁ = Uⱼ(Θⱼ, 𝒟ⱼ) (equations 9 and 10).">
+</p>
 
 | Paper / resource | Publication / year | Links |
 | --- | --- | --- |
