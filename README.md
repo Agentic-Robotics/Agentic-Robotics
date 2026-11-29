@@ -747,11 +747,11 @@ Repeated task sequences reveal who detects a failure, initiates recovery, and su
 
 The survey assesses autonomy at the level of the complete robotic system. It distinguishes recovery during one task, gains retained across tasks, and improvements in how the system produces later updates. Each claim calls for different evidence about execution and external support.
 
-## Contributing
+## 🤗 Contributing
 
 To suggest a paper, open an [issue](https://github.com/Agentic-Robotics/Agentic-Robotics/issues) with its official link, the subsection where it fits, and a sentence explaining its relevance. You can also submit a pull request using the existing table format. Corrections to entries, links and section assignments are welcome.
 
-## Citation
+## 📁 Citation
 
 If you use this survey in your work, please cite it using the following BibTeX entry.
 
