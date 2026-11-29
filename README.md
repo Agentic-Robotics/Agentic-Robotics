@@ -1,8 +1,24 @@
 # Agentic Robotics: A Functional Perspective
 
+<p align="center">
+  Shaoli&nbsp;Hu<sup>1,*</sup>, Kaichen&nbsp;Zhou<sup>2,3,*</sup>, Xuan&nbsp;Qi<sup>4,*</sup>, Yuhong&nbsp;Zhao<sup>1,*</sup>, Yue&nbsp;Ma<sup>1</sup>, Feng&nbsp;Chen<sup>5</sup>, Yuelei&nbsp;Li<sup>6</sup>, Zhuoyang&nbsp;Liu<sup>7</sup>, Ao&nbsp;Qu<sup>2</sup>, Mazeyu&nbsp;Ji<sup>1</sup>, Ruihai&nbsp;Wu<sup>6</sup>, Xiaomeng&nbsp;Hu<sup>8</sup>, Zhiqin&nbsp;Yang<sup>1</sup>, Chenxin&nbsp;Li<sup>8</sup>, Tsung-Yi&nbsp;Ho<sup>8</sup>, Zhiyong&nbsp;Fan<sup>1</sup>, Qifeng&nbsp;Chen<sup>1</sup>, Jinhua&nbsp;Zhao<sup>2</sup>, Wenhan&nbsp;Luo<sup>1</sup>, Mengyu&nbsp;Wang<sup>3</sup>, Paul&nbsp;Liang<sup>2</sup>, Fangneng&nbsp;Zhan<sup>1</sup>
+</p>
+
+<p align="center">
+  <sup>1</sup>&nbsp;HKUST &nbsp; <sup>2</sup>&nbsp;MIT &nbsp; <sup>3</sup>&nbsp;Harvard &nbsp; <sup>4</sup>&nbsp;UW &nbsp; <sup>5</sup>&nbsp;HKU &nbsp; <sup>6</sup>&nbsp;Caltech &nbsp; <sup>7</sup>&nbsp;UC Berkeley &nbsp; <sup>8</sup>&nbsp;CUHK
+</p>
+
+<p align="center">
+  <img src="assets/affiliations.png" width="900" alt="Institutional logos in affiliation order: HKUST, MIT, Harvard, UW, HKU, Caltech, UC Berkeley, CUHK">
+</p>
+
 Agentic robotics studies how robots autonomously select and coordinate available capabilities to achieve goals, using interaction feedback to revise their behavior. Recent foundation models offer new ways to interpret goals, plan actions, and assess outcomes, but translating these abilities into effective physical behavior requires decisions grounded in the robot’s observations, execution capabilities, and operating constraints. This survey investigates how recent robotic systems address this challenge through four functional aspects: perception and state representation; action interfaces and execution requirements; decision-making, planning, and coordination; and closed-loop feedback and capability improvement. Across these aspects, we analyze how foundation models, classical robotic methods, and learned policies contribute to acquiring relevant information, choosing feasible actions, and adjusting execution in agentic robotic pipelines. Within these pipelines, we further investigate how closed-loop feedback connects task execution with capability improvement, including changes to skills, programs, and models. We review benchmarks and reported results to assess how existing evaluations measure agentic execution and capability improvement, accounting for task demands, operating conditions, and externally provided information and execution support. We conclude by outlining research directions for reliable agentic execution and capability improvement, emphasizing how to perform evaluation reliably across tasks in real-world operation.
 
 <!-- Source manuscript revision: a0d806c11cf693cd08a6ecaeca7afe060da654a6; bibliography keys are retained in HTML comments for traceability. -->
+
+[![A robot observes, grasps and places a cup in a cabinet.](assets/figures/fig-01-overview.png)](assets/figures/fig-01-overview.png)
+
+**Figure 1.** The cup-placement task connects perception, action interfaces, planning and feedback across the survey.
 
 ## Table of Contents
 
@@ -41,12 +57,18 @@ Agentic robotics studies how robots autonomously select and coordinate available
   - [8.3. Adaptive Multi-Agent and Multi-Robot Coordination](#chapter-8-3)
   - [8.4. Evaluating Sustained Autonomy and Capability Development](#chapter-8-4)
 - [9. Conclusion](#chapter-9)
+- [Contributing](#contributing)
+- [Citation](#citation)
 
 <a id="chapter-1"></a>
 
 ## 1. Introduction
 
 A robot asked to put away a cup must find it, select a grasp it can execute, and decide what to do if the cup slips. The survey follows decisions like these across perception, action interfaces, planning, and feedback. It also asks what the system can retain for the next task and what evidence would establish a lasting gain.
+
+[![Four branches link representative studies to the survey subsections.](assets/figures/fig-02-survey-map.png)](assets/figures/fig-02-survey-map.png)
+
+**Figure 2.** The branches locate representative studies within the four functional sections.
 
 | Paper / resource | Publication / year | Links |
 | --- | --- | --- |
@@ -147,6 +169,10 @@ Foundation models can interpret an instruction, generate control code or actions
 
 Perception and memory make environmental information available for decisions. The analysis separates how a scene is represented, how task-relevant information is selected or queried, and how retained information is updated when the environment changes.
 
+[![Three panels show scene representation, information access and memory updates.](assets/figures/fig-03-perception.png)](assets/figures/fig-03-perception.png)
+
+**Figure 3.** A robot builds a scene representation, retrieves the details needed for its next action and updates its memory as the scene changes.
+
 <a id="chapter-3-1"></a>
 
 ### 3.1. Scene Representation and Understanding
@@ -212,6 +238,10 @@ An earlier observation can help locate a cup after it leaves view. The robot mus
 
 An agent must relate an intended operation to available execution capabilities and the current scene. This section examines the scope of a single invocation, the information required to specify it, and the execution conditions that can be checked or enforced.
 
+[![Action interfaces divide responsibility between the caller and the executor.](assets/figures/fig-04-action-interfaces.png)](assets/figures/fig-04-action-interfaces.png)
+
+**Figure 4.** The grasp interface determines who supplies the target pose and which execution conditions the robot can check.
+
 <a id="chapter-4-1"></a>
 
 ### 4.1. Action Specification and Delegation
@@ -267,6 +297,10 @@ Before motion begins, an executor can check whether a target pose is reachable o
 ## 5. Agentic Decision-Making, Planning and Coordination
 
 Decision-making connects available actions to task goals. The survey examines proposal and selection, planning and execution coordination, and the use of predicted outcomes to guide action selection or generation.
+
+[![Diagram of action selection, planning, coordination and predictive evaluation.](assets/figures/fig-05-decision-making.png)](assets/figures/fig-05-decision-making.png)
+
+**Figure 5.** Candidate actions can be evaluated through predicted outcomes and organized into a plan that respects task dependencies.
 
 | Paper / resource | Publication / year | Links |
 | --- | --- | --- |
@@ -370,6 +404,10 @@ A robot can plan toward an imagined future, compare candidate actions by their p
 ## 6. Closed-Loop Feedback and Capability Improvement
 
 Execution feedback supports outcome assessment, correction of the current task, retention of experience, and the organization of further learning. These functions are connected but need not occur in a fixed sequence, and successful recovery does not by itself demonstrate learning.
+
+[![Feedback loops connect outcome assessment and recovery to updates retained across tasks.](assets/figures/fig-07-feedback.png)](assets/figures/fig-07-feedback.png)
+
+**Figure 7.** Feedback can guide recovery during the current task and inform changes that carry over to later tasks.
 
 | Paper / resource | Publication / year | Links |
 | --- | --- | --- |
@@ -644,6 +682,10 @@ Training, observation access, tools, and runtime budgets affect how scores can b
 
 Three research directions concern how an agent changes its physical capabilities, chooses what to sense, and coordinates a robot team. Section 8.4 sets out how to evaluate the resulting decisions over repeated tasks.
 
+[![Four panels illustrate hardware changes, sensing, multi-robot coordination and evaluation.](assets/figures/fig-09-future-directions.png)](assets/figures/fig-09-future-directions.png)
+
+**Figure 9.** A shared cup-handling scenario illustrates the three research directions and how their effects might be evaluated over repeated tasks.
+
 <a id="chapter-8-1"></a>
 
 ### 8.1. Agent-Directed Software–Hardware Co-Development
@@ -700,3 +742,27 @@ Repeated task sequences reveal who detects a failure, initiates recovery, and su
 ## 9. Conclusion
 
 The survey assesses autonomy at the level of the complete robotic system. It distinguishes recovery during one task, gains retained across tasks, and improvements in how the system produces later updates. Each claim calls for different evidence about execution and external support.
+
+## Contributing
+
+To suggest a paper, open an [issue](https://github.com/Agentic-Robotics/Agentic-Robotics/issues) with its official link, the subsection where it fits, and a sentence explaining its relevance. You can also submit a pull request using the existing table format. Corrections to entries, links and section assignments are welcome.
+
+## Citation
+
+If you use this survey in your work, please cite it using the following BibTeX entry.
+
+```bibtex
+@misc{hu2026agenticrobotics,
+  title  = {{Agentic Robotics: A Functional Perspective}},
+  author = {Hu, Shaoli and Zhou, Kaichen and Qi, Xuan and
+            Zhao, Yuhong and Ma, Yue and Chen, Feng and
+            Li, Yuelei and Liu, Zhuoyang and Qu, Ao and
+            Ji, Mazeyu and Wu, Ruihai and Hu, Xiaomeng and
+            Yang, Zhiqin and Li, Chenxin and Ho, Tsung-Yi and
+            Fan, Zhiyong and Chen, Qifeng and Zhao, Jinhua and
+            Luo, Wenhan and Wang, Mengyu and Liang, Paul and
+            Zhan, Fangneng},
+  year   = {2026},
+  url    = {https://github.com/Agentic-Robotics/Agentic-Robotics}
+}
+```
