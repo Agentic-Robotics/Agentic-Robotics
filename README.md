@@ -107,6 +107,40 @@ Classical autonomy provides the foundations for interpreting what foundation mod
 
 Partial observability requires a robot to reason from incomplete observations and retained information. Task and motion planning, feedback control, layered architectures, and options provide complementary ways to organize decisions and execution at different levels of abstraction.
 
+<details>
+<summary>Belief updates and option execution (Eqs. 1–4)</summary>
+
+As a cup moves out of view, the robot can update its belief about the cup’s location and use an option to control its actions until termination, interruption, or timeout.
+
+```math
+b_t(s) = \Pr(s_t=s\mid h_t),
+\tag{1}
+```
+
+```math
+b_{t+1}(s') \propto Z(o_{t+1}\mid s',a_t)
+\sum_{s\in\mathcal{S}}T(s'\mid s,a_t)b_t(s),
+\tag{2}
+```
+
+```math
+\begin{aligned}
+\omega_k&\sim\mu(\cdot\mid h_{\tau_k},g),\qquad \omega_k\in\Omega,\\
+a_t&\sim\pi_{\omega_k}(\cdot\mid h_t),\qquad \tau_k\le t<\tau_{k+1}.
+\end{aligned}
+\tag{3}
+```
+
+```math
+\begin{aligned}
+\tau_{k+1}=\min\bigl\{\,t>\tau_k:\ &\beta_{\omega_k}(h_{\tau_k:t})=1\\
+&\lor\ e_t\in\mathcal{E}\ \lor\ t-\tau_k\ge\Delta\,\bigr\}.
+\end{aligned}
+\tag{4}
+```
+
+</details>
+
 | Paper / resource | Publication / year | Links |
 | --- | --- | --- |
 | Deliberation for autonomous robots: A survey <!-- bib:ingrand2017deliberation --> | Artificial Intelligence / 2017 | [Publication](https://doi.org/10.1016/j.artint.2014.11.003) |
@@ -177,6 +211,18 @@ Perception and memory make environmental information available for decisions. Th
 
 **Figure 3.** A robot builds a scene representation, retrieves the details needed for its next action and updates its memory as the scene changes.
 
+A new camera view updates the robot’s memory of the scene, and the placement goal guides which details it retrieves about the cup and shelf.
+
+```math
+m_t=u(m_{t-1},o_t,a_{t-1}).
+\tag{5}
+```
+
+```math
+c_t=q(m_t,g).
+\tag{6}
+```
+
 <a id="chapter-3-1"></a>
 
 ### 3.1. Scene Representation and Understanding
@@ -246,6 +292,14 @@ An agent must relate an intended operation to available execution capabilities a
 
 **Figure 4.** The grasp interface determines who supplies the target pose and which execution conditions the robot can check.
 
+During a grasp, the skill uses its invocation parameters and the interaction history to produce each primitive action until the next decision.
+
+```math
+a_t\sim\pi_{\omega_k}(\cdot\mid h_t,\xi_k),\qquad
+\tau_k\le t<\tau_{k+1}.
+\tag{7}
+```
+
 <a id="chapter-4-1"></a>
 
 ### 4.1. Action Specification and Delegation
@@ -305,6 +359,13 @@ Decision-making connects available actions to task goals. The survey examines pr
 [![Diagram of action selection, planning, coordination and predictive evaluation.](assets/figures/fig-05-decision-making.png)](assets/figures/fig-05-decision-making.png)
 
 **Figure 5.** Candidate actions can be evaluated through predicted outcomes and organized into a plan that respects task dependencies.
+
+Given the goal and the current scene context, the robot selects a skill and its parameters together, such as a grasp and a target pose.
+
+```math
+(\omega_k,\xi_k)\sim\mu(\cdot\mid c_{\tau_k},g),\qquad \omega_k\in\Omega.
+\tag{8}
+```
 
 | Paper / resource | Publication / year | Links |
 | --- | --- | --- |
@@ -412,6 +473,18 @@ Execution feedback supports outcome assessment, correction of the current task, 
 [![Feedback loops connect outcome assessment and recovery to updates retained across tasks.](assets/figures/fig-07-feedback.png)](assets/figures/fig-07-feedback.png)
 
 **Figure 7.** Feedback can guide recovery during the current task and inform changes that carry over to later tasks.
+
+The robot can assess whether the cup reached the shelf during this attempt and use evidence from experience to update a skill for later tasks.
+
+```math
+y_t=\mathcal{V}(h_{\tau_k:t},g,\omega_k,\xi_k).
+\tag{9}
+```
+
+```math
+\Theta_{j+1}=U_j(\Theta_j,\mathcal{D}_j).
+\tag{10}
+```
 
 | Paper / resource | Publication / year | Links |
 | --- | --- | --- |
