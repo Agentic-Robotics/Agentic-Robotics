@@ -1,19 +1,19 @@
 # Agentic Robotics: A Functional Perspective
 
 <p align="center">
-  Shaoli&nbsp;Hu<sup>1,*</sup>, Kaichen&nbsp;Zhou<sup>2,3,*</sup>, Xuan&nbsp;Qi<sup>4,*</sup>, Yuhong&nbsp;Zhao<sup>1,*</sup>, Yue&nbsp;Ma<sup>1</sup>, Feng&nbsp;Chen<sup>5</sup>, Yuelei&nbsp;Li<sup>6</sup>, Zhuoyang&nbsp;Liu<sup>7</sup>, Ao&nbsp;Qu<sup>2</sup>, Mazeyu&nbsp;Ji<sup>1</sup>, Ruihai&nbsp;Wu<sup>6</sup>, Xiaomeng&nbsp;Hu<sup>8</sup>, Zhiqin&nbsp;Yang<sup>1</sup>, Chenxin&nbsp;Li<sup>8</sup>, Tsung-Yi&nbsp;Ho<sup>8</sup>, Zhiyong&nbsp;Fan<sup>1</sup>, Qifeng&nbsp;Chen<sup>1</sup>, Jinhua&nbsp;Zhao<sup>2</sup>, Wenhan&nbsp;Luo<sup>1</sup>, Mengyu&nbsp;Wang<sup>3</sup>, Paul&nbsp;Liang<sup>2</sup>, Fangneng&nbsp;Zhan<sup>1,✉</sup>
+  Shaoli&nbsp;Hu<sup>1,*</sup>, Kaichen&nbsp;Zhou<sup>2,3,*</sup>, Xuan&nbsp;Qi<sup>4,*</sup>, Yuhong&nbsp;Zhao<sup>1,*</sup>, Yue&nbsp;Ma<sup>1</sup>, Feng&nbsp;Chen<sup>5</sup>, Yuelei&nbsp;Li<sup>6</sup>, Zhuoyang&nbsp;Liu<sup>7</sup>, Ao&nbsp;Qu<sup>2</sup>, Mazeyu&nbsp;Ji<sup>1</sup>, Ruihai&nbsp;Wu<sup>6</sup>, Xiaomeng&nbsp;Hu<sup>8</sup>, Zhiqin&nbsp;Yang<sup>1</sup>, Chenxin&nbsp;Li<sup>8</sup>, Tsung-Yi&nbsp;Ho<sup>8</sup>, Zhiyong&nbsp;Fan<sup>1</sup>, Qifeng&nbsp;Chen<sup>1</sup>, Jinhua&nbsp;Zhao<sup>2</sup>, Wenhan&nbsp;Luo<sup>1</sup>, Mengyu&nbsp;Wang<sup>3</sup>, Mac&nbsp;Schwager<sup>9</sup>, Paul&nbsp;Liang<sup>2</sup>, Fangneng&nbsp;Zhan<sup>1,✉</sup>
 </p>
 
 <p align="center">
-  <sup>1</sup>&nbsp;HKUST &nbsp; <sup>2</sup>&nbsp;MIT &nbsp; <sup>3</sup>&nbsp;Harvard &nbsp; <sup>4</sup>&nbsp;UW &nbsp; <sup>5</sup>&nbsp;HKU &nbsp; <sup>6</sup>&nbsp;Caltech &nbsp; <sup>7</sup>&nbsp;UC Berkeley &nbsp; <sup>8</sup>&nbsp;CUHK
+  <sup>1</sup>&nbsp;HKUST &nbsp; <sup>2</sup>&nbsp;MIT &nbsp; <sup>3</sup>&nbsp;Harvard &nbsp; <sup>4</sup>&nbsp;UW &nbsp; <sup>5</sup>&nbsp;HKU &nbsp; <sup>6</sup>&nbsp;Caltech &nbsp; <sup>7</sup>&nbsp;UC Berkeley &nbsp; <sup>8</sup>&nbsp;CUHK &nbsp; <sup>9</sup>&nbsp;Stanford
 </p>
 
 <p align="center">
-  ✉ Corresponding author: Fangneng Zhan (<a href="mailto:fnzhan@ust.hk">fnzhan@ust.hk</a>)
+  ✉ <a href="mailto:fnzhan@ust.hk">fnzhan@ust.hk</a>
 </p>
 
 <p align="center">
-  <img src="assets/affiliations.png" width="900" alt="Institutional logos in affiliation order: HKUST, MIT, Harvard, UW, HKU, Caltech, UC Berkeley, CUHK">
+  <img src="assets/affiliations.png" width="900" alt="Institutional logos in affiliation order: HKUST, MIT, Harvard, UW, HKU, Caltech, UC Berkeley, CUHK, Stanford">
 </p>
 
 Agentic robotics studies how robots autonomously select and coordinate available capabilities to achieve goals, using interaction feedback to revise their behavior. Recent foundation models offer new ways to interpret goals, plan actions, and assess outcomes, but translating these abilities into effective physical behavior requires decisions grounded in the robot’s observations, execution capabilities, and operating constraints. This survey investigates how recent robotic systems address this challenge through four functional aspects: perception and state representation; action interfaces and execution requirements; decision-making, planning, and coordination; and closed-loop feedback and capability improvement. Across these aspects, we analyze how foundation models, classical robotic methods, and learned policies contribute to acquiring relevant information, choosing feasible actions, and adjusting execution in agentic robotic pipelines. Within these pipelines, we further investigate how closed-loop feedback connects task execution with capability improvement, including changes to skills, programs, and models. We review benchmarks and reported results to assess how existing evaluations measure agentic execution and capability improvement, accounting for task demands, operating conditions, and externally provided information and execution support. We conclude by outlining research directions for reliable agentic execution and capability improvement, emphasizing how to perform evaluation reliably across tasks in real-world operation.
@@ -799,8 +799,8 @@ If you use this survey in your work, please cite it using the following BibTeX e
             Ji, Mazeyu and Wu, Ruihai and Hu, Xiaomeng and
             Yang, Zhiqin and Li, Chenxin and Ho, Tsung-Yi and
             Fan, Zhiyong and Chen, Qifeng and Zhao, Jinhua and
-            Luo, Wenhan and Wang, Mengyu and Liang, Paul and
-            Zhan, Fangneng},
+            Luo, Wenhan and Wang, Mengyu and Schwager, Mac and
+            Liang, Paul and Zhan, Fangneng},
   year   = {2026},
   url    = {https://github.com/Agentic-Robotics/Agentic-Robotics}
 }
