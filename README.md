@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2611.39572">arXiv:2611.39572</a> &nbsp;·&nbsp; ✉ <a href="mailto:fnzhan@ust.hk">fnzhan@ust.hk</a>
+  <a href="https://arxiv.org/abs/2611.39572">📄 arXiv:2611.39572</a> &nbsp;·&nbsp; ✉ <a href="mailto:fnzhan@ust.hk">fnzhan@ust.hk</a>
 </p>
 
 <p align="center">
