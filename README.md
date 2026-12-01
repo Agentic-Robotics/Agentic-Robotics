@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  ✉ <a href="mailto:fnzhan@ust.hk">fnzhan@ust.hk</a>
+  <a href="https://arxiv.org/abs/2611.39572">arXiv:2611.39572</a> &nbsp;·&nbsp; ✉ <a href="mailto:fnzhan@ust.hk">fnzhan@ust.hk</a>
 </p>
 
 <p align="center">
@@ -802,6 +802,8 @@ If you use this survey in your work, please cite it using the following BibTeX e
             Luo, Wenhan and Wang, Mengyu and Schwager, Mac and
             Liang, Paul and Zhan, Fangneng},
   year   = {2026},
-  url    = {https://github.com/Agentic-Robotics/Agentic-Robotics}
+  eprint = {2611.39572},
+  archivePrefix = {arXiv},
+  url    = {https://arxiv.org/abs/2611.39572}
 }
 ```
